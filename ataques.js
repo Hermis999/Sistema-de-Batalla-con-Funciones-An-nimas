@@ -43,3 +43,10 @@ for (let i = 0; i < ataques.length; i++) {
         }
     }, (i + 1) * 2000);
 }
+
+
+/* 👉 Esto fue lo que nuestro grupo dijo sobre los tipos de funciones, cual nos parece mejor entre las 2:
+        nos gustan las funciones tipo arrow ya que estas cuentan con una 
+        sintaxis mas sencilla de entender y es mucho mas clara a la hora 
+        de leer el código, además de que su estructura contiene menos caracteres 
+        lo que la puede hacer mas rápida de hacer */
